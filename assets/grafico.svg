@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="sans-serif">
+<rect width="900" height="460" fill="#0b1020"/>
+<text x="40" y="46" fill="#e8ecf8" font-size="24" font-weight="bold">Viewing score by launch (demo log)</text>
+<text x="40" y="76" fill="#9aa7c7" font-size="16">distance + cloud + wind, 0-100 · reference 2026-12-18 12:00 UTC</text>
+<rect x="70" y="157.5" width="140" height="212.5" rx="10" fill="#f97316"/>
+<text x="140" y="147.5" fill="#ffedd5" font-size="19" font-weight="bold" text-anchor="middle">85</text>
+<text x="140" y="396" fill="#9aa7c7" font-size="14" text-anchor="middle">Aurora-1 cubesat</text>
+<rect x="275" y="229.0" width="140" height="141.0" rx="10" fill="#f97316"/>
+<text x="345" y="219.0" fill="#ffedd5" font-size="19" font-weight="bold" text-anchor="middle">56</text>
+<text x="345" y="396" fill="#9aa7c7" font-size="14" text-anchor="middle">Maré Alta cargo</text>
+<rect x="480" y="246.2" width="140" height="123.8" rx="10" fill="#f97316"/>
+<text x="550" y="236.2" fill="#ffedd5" font-size="19" font-weight="bold" text-anchor="middle">50</text>
+<text x="550" y="396" fill="#9aa7c7" font-size="14" text-anchor="middle">Cerrado weather sat</text>
+<rect x="685" y="126.8" width="140" height="243.2" rx="10" fill="#64748b"/>
+<text x="755" y="116.8" fill="#ffedd5" font-size="19" font-weight="bold" text-anchor="middle">97</text>
+<text x="755" y="396" fill="#9aa7c7" font-size="14" text-anchor="middle">Pampa sounding rocke (flown)</text>
+<line x1="40" y1="370" x2="870" y2="370" stroke="#f97316" stroke-width="3"/>
+</svg>
