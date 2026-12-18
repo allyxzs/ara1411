@@ -1,0 +1,41 @@
+{
+  "referenceIso": "2026-12-18T12:00:00Z",
+  "launches": [
+    {
+      "name": "Aurora-1 cubesat",
+      "vehicle": "Falcon-class",
+      "site": "Alcântara",
+      "liftoffIso": "2026-12-20T14:30:00Z",
+      "distanceKm": 18,
+      "cloudCoverPct": 25,
+      "windKmh": 14
+    },
+    {
+      "name": "Maré Alta cargo",
+      "vehicle": "Electron-class",
+      "site": "Alcântara",
+      "liftoffIso": "2026-12-19T03:05:00Z",
+      "distanceKm": 42,
+      "cloudCoverPct": 60,
+      "windKmh": 22
+    },
+    {
+      "name": "Cerrado weather sat",
+      "vehicle": "Vega-class",
+      "site": "Kourou",
+      "liftoffIso": "2026-12-27T01:20:00Z",
+      "distanceKm": 900,
+      "cloudCoverPct": 10,
+      "windKmh": 8
+    },
+    {
+      "name": "Pampa sounding rocket",
+      "vehicle": "Suborbital",
+      "site": "Barreira do Inferno",
+      "liftoffIso": "2026-12-17T15:00:00Z",
+      "distanceKm": 6,
+      "cloudCoverPct": 5,
+      "windKmh": 10
+    }
+  ]
+}
